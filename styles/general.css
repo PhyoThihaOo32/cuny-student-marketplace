@@ -1,0 +1,133 @@
+/*
+Student ID: 24492624
+Name: Phyo T. Oo
+File Name: general.css
+Date: Dec 04 2026
+Description: Common layout, navigation, footer, and focus styles.
+*/
+
+/* Shared page layout */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background-color: #eef6fc;
+  color: #12273b;
+}
+
+/* The same navigation appears on every page */
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 20px;
+  background-color: #f3f9fa;
+  border-bottom: 1px solid #d7e5ed;
+}
+
+.nav-bar > a {
+  flex-shrink: 0;
+}
+
+#page-logo {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+}
+
+#nav-pages {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 20px;
+}
+
+#nav-pages > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+
+#nav-pages a {
+  padding: 7px 9px;
+  border-radius: 6px;
+  color: #003b71;
+  text-decoration: none;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+#nav-pages a:hover,
+#nav-pages a[aria-current="page"] {
+  background-color: #dfedf7;
+}
+
+/* Visible keyboard focus for links, buttons, and fields */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #0077b6;
+  outline-offset: 3px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Footer stays below short pages and follows longer content */
+.footer {
+  margin-top: auto;
+  padding: 16px 20px;
+  background-color: #003b71;
+  color: white;
+  text-align: center;
+  font-size: 14px;
+}
+
+.footer p {
+  margin: 0;
+  letter-spacing: 0.3px;
+}
+
+.footer a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .nav-bar {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  #nav-pages,
+  #nav-pages > div {
+    justify-content: center;
+  }
+
+  #nav-pages {
+    width: 100%;
+  }
+}

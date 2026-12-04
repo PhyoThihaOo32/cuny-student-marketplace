@@ -1,0 +1,59 @@
+/*
+Student ID: 24492624
+Name: Phyo T. Oo
+File Name: about.css
+Date: Oct 30 2026
+Description: CSS styles for about page
+*/
+
+/* Background fills the space between the header and footer */
+.about {
+  flex: 1;
+  color: rgb(9, 54, 91);
+  background-image: url("../img/about.jpg");
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}
+
+/* Light panel keeps the text readable */
+.about-content {
+  max-width: 100%;
+  padding: 15px 25px;
+  line-height: 1.2;
+}
+
+.about h1 {
+  margin: 0 0 20px;
+  font-size: 28px;
+  text-align: center;
+}
+
+.about-intro {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 0;
+}
+
+.about h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.about p {
+  margin: 0 0 10px;
+}
+
+/* Four sections arranged in two columns */
+.about-sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 40px;
+}
+
+/* Stack the sections on smaller screens */
+@media (max-width: 700px) {
+  .about-sections {
+    grid-template-columns: 1fr;
+  }
+}

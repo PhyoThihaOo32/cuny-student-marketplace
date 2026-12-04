@@ -1,0 +1,119 @@
+/*
+Student ID: 24492624
+Name: Phyo T. Oo
+File Name: contact.css
+Date: Oct 30 2026
+Description: CSS styles for the contact page
+*/
+
+#background-image-container {
+  flex: 1;
+  background-image: url("../img/contact-background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Contact page */
+.contact-body {
+  line-height: normal;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 25px 20px;
+}
+
+.contact-body > h1 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0 0 25px;
+}
+
+/* Equal-height panels */
+.contact-box-container {
+  display: flex;
+  align-items: stretch;
+  gap: 30px;
+}
+
+#contact-from-container,
+#give-us-a-call {
+  flex: 1;
+  min-width: 0;
+  padding: 28px;
+}
+
+/* Form */
+#contact-from {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#name-input {
+  display: flex;
+  gap: 15px;
+}
+
+#name-input > div {
+  flex: 1;
+  min-width: 0;
+}
+
+#college {
+  color: rgba(99, 99, 99, 0.8);
+}
+
+#contact-from input,
+#contact-from select,
+#contact-from textarea {
+  background-color: rgba(255, 255, 255, 0.8);
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font: inherit;
+}
+
+/* Highlight the field when selected */
+#contact-from input:focus,
+#contact-from select:focus,
+#contact-from textarea:focus {
+  outline: 1px solid #3aa0e8;
+}
+
+/* Contact page buttons */
+.contact-body button {
+  padding: 12px 20px;
+  background-color: #0b5294;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-body button:hover {
+  background-color: #01386b;
+}
+
+#give-us-a-call p {
+  margin: 0 0 16px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+#customer-support-ph-number {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Stack the panels and name fields on phones */
+@media (max-width: 700px) {
+  .contact-box-container,
+  #name-input {
+    flex-direction: column;
+  }
+}

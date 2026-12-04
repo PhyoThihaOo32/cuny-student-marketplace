@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Phyo T. Oo" />
+    <meta
+      name="description"
+      content="This is the contact page for CUNY Student Market Place."
+    />
+    <title>Contact | CUNY Student Marketplace</title>
+    <link rel="stylesheet" href="./styles/general.css" />
+    <link rel="stylesheet" href="./styles/contact.css" />
+  </head>
+  <body>
+    <header class="nav-bar">
+      <a href="index.html">
+        <img
+          id="page-logo"
+          src="./img/logo.png"
+          alt="CUNY Student Marketplace home"
+        />
+      </a>
+      <nav id="nav-pages" aria-label="Main navigation">
+        <div>
+          <a href="products_textbooks.html">Textbooks</a>
+          <a href="products_furnitures.html">Furniture</a>
+          <a href="products_accessories.html">Accessories</a>
+          <a href="products_miscellaneous.html">Miscellaneous</a>
+        </div>
+        <div>
+          <a href="cart.html">Cart</a>
+          <a href="index.html">Home</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+          <a href="about.html">About</a>
+        </div>
+      </nav>
+    </header>
+    <div id="background-image-container">
+      <div class="contact-body">
+        <h1>How would you like to contact CUNY Student Marketplace?</h1>
+        <div class="contact-box-container">
+          <!-- contact form -->
+          <div id="contact-from-container">
+            <form id="contact-from">
+              <div id="name-input">
+                <div>
+                  <input
+                    type="text"
+                    id="firstName"
+                    name="firstName"
+                    placeholder="First name"
+                  />
+                </div>
+
+                <div>
+                  <input
+                    type="text"
+                    id="lastName"
+                    name="lastName"
+                    placeholder="Last name"
+                  />
+                </div>
+              </div>
+
+              <input
+                type="text"
+                id="studentID"
+                name="studentID"
+                placeholder="Student ID"
+              />
+
+              <input type="email" id="email" name="email" placeholder="Email" />
+
+              <input
+                type="tel"
+                id="phoneNumber"
+                name="phoneNumber"
+                placeholder="Phone"
+              />
+              <!-- CUNY college selection -->
+
+              <select name="college" id="college" required>
+                <option value="" disabled selected>
+                  Choose your CUNY college
+                </option>
+                <option value="baruch">Baruch College</option>
+                <option value="bmcc">
+                  Borough of Manhattan Community College
+                </option>
+                <option value="bronx">Bronx Community College</option>
+                <option value="brooklyn">Brooklyn College</option>
+                <option value="staten-island">College of Staten Island</option>
+                <option value="journalism">
+                  Craig Newmark Graduate School of Journalism
+                </option>
+                <option value="graduate-center">CUNY Graduate Center</option>
+                <option value="public-health">
+                  CUNY Graduate School of Public Health and Health Policy
+                </option>
+                <option value="labor-urban-studies">
+                  CUNY School of Labor and Urban Studies
+                </option>
+                <option value="law">CUNY School of Law</option>
+                <option value="medicine">CUNY School of Medicine</option>
+                <option value="professional-studies">
+                  CUNY School of Professional Studies
+                </option>
+                <option value="guttman">Guttman Community College</option>
+                <option value="hostos">Hostos Community College</option>
+                <option value="hunter">Hunter College</option>
+                <option value="john-jay">
+                  John Jay College of Criminal Justice
+                </option>
+                <option value="kingsborough">
+                  Kingsborough Community College
+                </option>
+                <option value="laguardia">LaGuardia Community College</option>
+                <option value="lehman">Lehman College</option>
+                <option value="macaulay">Macaulay Honors College</option>
+                <option value="medgar-evers">Medgar Evers College</option>
+                <option value="city-tech">
+                  New York City College of Technology
+                </option>
+                <option value="queens">Queens College</option>
+                <option value="queensborough">
+                  Queensborough Community College
+                </option>
+                <option value="city-college">
+                  The City College of New York
+                </option>
+                <option value="york">York College</option>
+              </select>
+              <!-- contact reason -->
+              <textarea
+                name="contactReason"
+                id="contact-reason"
+                rows="5"
+                placeholder="Tell us how we can help you..."
+              ></textarea>
+              <button type="button" id="contact-us-form-btn">Contact Us</button>
+            </form>
+          </div>
+          <!-- Give us a call box  -->
+          <div id="give-us-a-call">
+            <h3>Need Help?</h3>
+            <p>
+              Have a question about buying, selling, or using the marketplace?
+              Give us a call.
+            </p>
+            <p id="customer-support-ph-number">1-800-664-9073</p>
+            <br />
+            <h3>Chat with us</h3>
+            <p>24/7 Customer Service.</p>
+            <button id="chat-btn">Let's Chat</button>
+            <br />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>
+        &copy; 2026 CUNY Student Marketplace By
+        <a href="https://www.linkedin.com/in/phyothihaoo/">Phyo T. Oo</a>
+      </p>
+    </footer>
+  </body>
+</html>

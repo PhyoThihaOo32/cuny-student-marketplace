@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Phyo T. Oo" />
+    <meta
+      name="description"
+      content="Shop furniture and dorm essentials at CUNY Student Marketplace."
+    />
+    <title>Furniture | CUNY Student Marketplace</title>
+    <link rel="stylesheet" href="styles/products.css" />
+  </head>
+  <body onload="showFurnitures()">
+    <!-- Header and navigation -->
+    <header class="nav-bar">
+      <a href="index.html">
+        <img
+          id="page-logo"
+          src="./img/logo.png"
+          alt="CUNY Student Marketplace home"
+        />
+      </a>
+
+      <nav id="nav-pages" aria-label="Main navigation">
+        <div>
+          <a href="products_textbooks.html">Textbooks</a>
+          <a href="products_furnitures.html" aria-current="page">Furniture</a>
+          <a href="products_accessories.html">Accessories</a>
+          <a href="products_miscellaneous.html">Miscellaneous</a>
+        </div>
+        <div>
+          <a href="cart.html">Cart</a>
+          <a href="index.html">Home</a>
+          <a href="contact.html">Contact</a>
+          <a href="about.html">About</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Furniture: 12 listings using the shared product card styles -->
+    <main class="furniture-products">
+      <h1 class="products-heading">Furniture &amp; Dorm Essentials</h1>
+      <div class="product-container"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>
+        &copy; 2026 CUNY Student Marketplace By
+        <a href="https://www.linkedin.com/in/phyothihaoo/">Phyo T. Oo</a>
+      </p>
+    </footer>
+    <script src="data/furnitures.js"></script>
+    <script src="scripts/products.js"></script>
+  </body>
+</html>

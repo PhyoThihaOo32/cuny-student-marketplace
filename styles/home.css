@@ -1,0 +1,61 @@
+/*
+Student ID: 24492624
+Name: Phyo T. Oo
+File Name: home.css
+Date: Oct 30 2026
+Description: CSS styles for index(home) page
+*/
+
+/* Background between the header and footer */
+.home {
+  line-height: normal;
+  flex: 1;
+  min-height: 550px;
+  padding: 40px 20px;
+  text-align: center;
+
+  background-color: #eef6fc;
+  background-image: url("../img/campus.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Welcome text */
+.home h1 {
+  margin: 0 0 15px;
+  font-size: 36px;
+}
+
+.home h2 {
+  margin: 0 0 15px;
+  font-size: 26px;
+}
+
+.home p {
+  max-width: 550px;
+  margin: 0 auto 20px;
+  line-height: 1.6;
+}
+
+/* Learn more link */
+.home a {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: #003b71;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  letter-spacing: 2px;
+}
+
+.home a:hover {
+  background-color: #00284d;
+}
+
+/* Smaller heading on mobile */
+@media (max-width: 600px) {
+  .home h1 {
+    font-size: 28px;
+  }
+}

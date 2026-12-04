@@ -1,0 +1,199 @@
+/*
+Student ID: 24492624
+Name: Phyo T. Oo
+File Name: cart.css
+Date: Dec 04 2026
+Description: A single responsive cart panel with a proportional graduation background.
+*/
+
+/* Fit the screen initially; grow naturally as more items are added */
+.cart-page {
+  flex: 1 0 auto;
+  padding: 28px 20px 40px;
+  background-color: #f5efdf;
+  background-image: url("../img/cart-campus-background.png");
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}
+
+.cart-container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.cart-items {
+  padding: 26px;
+  border: 1px solid #d0e0eb;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 6px 24px rgba(18, 55, 82, 0.1);
+}
+
+.cart-page h2 {
+  margin: 0 0 20px;
+  color: #003b71;
+  font-size: 24px;
+}
+
+/* Keep any horizontal scrolling inside the table on small screens */
+.cart-table {
+  overflow-x: auto;
+}
+
+.cart-page table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+}
+
+.cart-page th,
+.cart-page td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #dce6ed;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.cart-page thead th {
+  padding-top: 10px;
+  color: #526a7e;
+  font-size: 13px;
+}
+
+.cart-page th:first-child,
+.cart-page td:first-child {
+  padding-left: 0;
+}
+
+.cart-product {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cart-product img {
+  flex-shrink: 0;
+  width: 58px;
+  height: 76px;
+  object-fit: contain;
+}
+
+.cart-product span {
+  max-width: 420px;
+}
+
+.cart-price {
+  white-space: nowrap;
+  font-weight: bold;
+}
+
+/* The subtotal stays directly below the price column */
+.cart-page tfoot th,
+.cart-page tfoot td {
+  padding-top: 22px;
+  border-bottom: none;
+}
+
+#cart-total {
+  color: #003b71;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Continue Shopping, Checkout, and Clear Cart share one row */
+.cart-actions,
+.cart-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.cart-actions {
+  justify-content: space-between;
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid #dce6ed;
+}
+
+.continue-shopping {
+  color: #003b71;
+  font-weight: bold;
+  text-underline-offset: 4px;
+}
+
+.cart-page button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: #003b71;
+  color: white;
+  cursor: pointer;
+}
+
+.cart-page button:hover:not(:disabled) {
+  background-color: #00284d;
+}
+
+.cart-page .remove-btn {
+  padding: 7px 10px;
+  background-color: #edf3f8;
+  color: #003b71;
+  font-size: 14px;
+}
+
+.cart-page .remove-btn:hover:not(:disabled),
+.cart-page #clear-cart-btn:hover:not(:disabled) {
+  background-color: #d4e4f0;
+  color: #003b71;
+}
+
+.cart-page #clear-cart-btn {
+  background-color: #e7f1f8;
+  color: #003b71;
+}
+
+.cart-page button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Friendly empty state, with no quantity controls */
+.cart-page .empty-cart {
+  padding: 48px 16px;
+  text-align: center;
+}
+
+.empty-cart strong,
+.empty-cart span {
+  display: block;
+}
+
+.empty-cart strong {
+  margin-bottom: 8px;
+  color: #003b71;
+  font-size: 20px;
+}
+
+.empty-cart span {
+  color: #526a7e;
+}
+
+@media (max-width: 600px) {
+  .cart-page {
+    padding: 20px 12px 28px;
+  }
+
+  .cart-items {
+    padding: 20px 16px;
+  }
+
+  .cart-buttons {
+    width: 100%;
+  }
+
+  .cart-buttons button {
+    flex: 1;
+  }
+}
